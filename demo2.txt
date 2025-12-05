@@ -1,0 +1,7 @@
+import time
+language=input("Enter the language:")
+if (language=="Python"):
+    print(language,":Best coding language")
+print()
+time.sleep(3)
+print("End of an application")    
